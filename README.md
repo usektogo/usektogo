@@ -1,39 +1,19 @@
-# Hi, I'm Urška 👋
+# Urška Kugovnik
 
-**Ecologist · IoT Builder · BSc Environmental Sciences (University of Nova Gorica)**
+**Environmental researcher · Air quality, monitoring & environmental data**
 
-Nature shaped me before I began to understand it.
-I build sensor networks because the most direct path from a question to an answer is measurement.
+I work where environmental science meets measurements and data. At the Milan Vidmar Electric Power Research Institute (EIMV) I work on operational environmental data systems and environmental studies for the power grid. Alongside, I develop open-source tools for air quality monitoring and citizen science.
 
-I commute too much and use every spare moment to work towards something closer to the ground.
+## Open-source work
 
-## What I build
+- 🌬️ **AirVibe**: open-source air quality monitoring platform for citizen science and education (Raspberry Pi, Python, InfluxDB, Grafana). Developed in EIMV's Environment department.
+- 🌱 **SoilVibe**: soil microclimate monitoring (experimental).
 
-- 🌬️ **AirVibe** — air quality monitoring network across Slovenia. Raspberry Pi, Python, InfluxDB, Grafana. Running 24/7.
-- 🌱 **SoilVibe** — soil microclimate and light monitoring for plants. Currently: basil experiment under LED vs. daylight.
+## Focus
 
-## How I work
-
-Open source. Real hardware. Real data. No simulation.
-
-## Full project on Hackster.io
-[AirVibe — Distributed Air Quality Network across Slovenia](https://www.hackster.io/usektogo/airvibe-distributed-air-quality-network-across-slovenia-52fbeb)
+🌿 Air quality · monitoring & visualisation · open data · citizen science
+🛠 PostgreSQL · Grafana · Python · Raspberry Pi · QGIS · Linux
 
 ## Links
 
-🌐 [ukstudiolab.com](https://ukstudiolab.com)
-
-✉️ [info@ukstudiolab.com](mailto:info@ukstudiolab.com)
-
-🌬️ [AirVibe network](https://airvibe.info)
-
-💼 [LinkedIn](https://www.linkedin.com/in/urska-kugovnik)
-
-☕ [Support my work](https://ko-fi.com/ukstudiolab)
-
-[YouTube](https://youtu.be/vXMPn7Es-UU)
-
-## Guides
-
-I also put together a PDF guide covering this setup step by step — Tailscale, Nginx, Grafana, iptables proxy. 
-Available here: https://ko-fi.com/s/996282c08d
+🌐 [ukstudiolab.com](https://ukstudiolab.com) · 🌬️ [AirVibe network](https://airvibe.info) · 💼 [LinkedIn](https://www.linkedin.com/in/urska-kugovnik)
