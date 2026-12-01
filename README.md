@@ -12,6 +12,7 @@ I work where environmental science meets measurements and data. At the Milan Vid
 ## Focus
 
 🌿 Air quality · monitoring & visualisation · open data · citizen science
+
 🛠 PostgreSQL · Grafana · Python · Raspberry Pi · QGIS · Linux
 
 ## Links
